@@ -1,0 +1,262 @@
+/*
+1. Google Fonts
+2. Variabili globali (:root)
+3. Fondamenta (html, body)
+4. Tipografia (titoli, paragrafi, link)
+5. Componenti (navbar, section, bottoni) 
+6. Colori e background
+7. Sizing
+8. Form
+9. Altri layout (griglie e contenitori)
+10. 10 Animazioni
+*/
+
+
+/* 1) Fonts */
+    
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Outfit:wght@100..900&display=swap');
+
+/* 2) Variabili */
+
+:root {
+    --primary-color: #000000CC;
+    --background-color: #fff;  
+    --background-color-2:#00000012;
+    --pop-color: #12B0E5;
+    --link-hover-color:#12B0E5;
+    
+    --custom-radius:0px;
+    --btn-radius:19px 19px 19px 19px;
+    --btn-padding: 0.5rem 1rem;
+    --section-padding: 120px;    
+    --main-font: "Outfit", serif;
+    --alt-font: "Barlow Semi Condensed", serif;
+}
+
+
+/* 3) Fondamenta (html, body) */
+
+html {
+    font-size: 17px; /* Base del rem */
+    scroll-behavior: smooth;
+    color:  var(--primary-color);
+}
+
+body {
+    background-color: var(--background-color); 
+    color: #333;
+    font-size: 1rem;
+    font-family: var(--main-font);
+    line-height: 1.6;
+}
+
+
+/* 4) Tipografia (titoli, paragrafi, link) */
+
+.alt-font{
+    font-family: var(--alt-font);
+}
+
+h1, h3, h4, h5, h6 {
+    line-height: 1.2;
+    color: var(--primary-color);
+}
+
+h1 {
+    font-size: 5rem;
+    line-height: 1;
+    letter-spacing: -0.25rem;
+}
+
+h2 {
+    font-size: 4rem;
+    line-height: 1.1;
+    color:var(--primary-color);
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+h4 {
+    font-size: 2rem;
+}
+
+h6{
+    color:var(--primary-color);
+}
+
+p {
+    margin-bottom: 0;
+}
+
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+.text-xl{
+    font-size: 3rem;
+    line-height: 1.1;
+}
+
+.text-lg{
+    font-size: 2.3rem;
+    line-height: 1.1;
+}
+
+.text-md{
+    font-size: 1.5rem;
+    line-height: 1.4;
+}
+
+.bold{
+    font-weight: 700;
+}
+
+
+/* 5) Componenti (bottoni, moduli, ecc.) */
+
+body {
+    background-color: var(--background-color);
+    color: var(--primary-color);
+}
+
+.nav-item{
+    padding: 0.5rem 2rem;
+}
+
+.nav-link{
+    font-size: 15px;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+.navbar-container{
+    border-bottom: 1px solid color(srgb 1 1 1 / 0.5);
+}
+
+.navbar.scrolled .navbar-container{
+    border-bottom: transparent;
+}
+
+.navbar {
+  transition: background-color 0.3s ease-in-out;
+}
+
+.navbar.scrolled {
+  background-color: rgba(0, 0, 0, 0.8) !important; 
+}
+
+ul.dropdown-menu {
+    background-color: transparent;
+    border: transparent;
+}
+
+.dropdown-menu li{
+    background-color: rgba(0, 0, 0, 0.8) !important;
+    margin-bottom: 0.1rem;
+}
+
+.dropdown-menu li a{
+    color:white;
+    font-weight:300;
+    font-size: 15px;
+}
+
+.navbar-toggler, .navbar-toggler:focus, .navbar-toggler:focus-within {
+    border: unset;
+    box-shadow: none;
+}
+
+#footer ul{
+    list-style-type: none;
+}
+
+#footer ul li a, #footer, #footer p, #footer a{
+    font-size: 15px;
+}
+
+.bg-dark ul li a, .bg-dark, .bg-dark p, .bg-dark a{
+    color: #fff;
+}
+
+.bg-dark ul li a:hover, .bg-dark a:hover{
+    color: var(--pop-color);
+}
+
+section{
+    padding-top:var(--section-padding);
+    padding-bottom:var(--section-padding);
+}
+
+section.half-section, .half-section{
+    padding-top:calc(var(--section-padding)/2);
+    padding-bottom:calc(var(--section-padding)/2);
+}
+
+
+/* 6) Colori e background */
+
+a {
+    color: var(--primary-color);
+}
+
+a:hover {
+    color: var(--link-hover-color);
+}
+
+
+
+/* 7) Sizing */
+
+.min-vh-30{
+    min-height:30vh;
+}
+
+.min-vh-50{
+    min-height:50vh;
+}
+
+.min-vh-100{
+    min-height:100vh;
+}
+
+.min-vw-30{
+    min-width:30vw;
+}
+
+.min-vw-50{
+    min-width:50vw;
+}
+
+.min-vw-100{
+    min-width:100vw;
+}
+
+.vw-30{
+    width:30vw;
+}
+
+.vw-50{
+    width:50vw;
+}
+
+.vw-100{
+    width:100vw;
+}
+
+
+/* 8 Form di contatto */
+
+
+/* 9) Altri layout (contenitori, parti grafiche)*/
+
+
+
+/* 10) Animazioni */
+
